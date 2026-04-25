@@ -1,0 +1,15 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mcp-mgccli"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["mcp"]
+
+[project.scripts]
+mgc-mcp = "mcp_mgccli.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["mcp_mgccli"]
